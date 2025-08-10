@@ -1,0 +1,505 @@
+{
+	"info": {
+		"_postman_id": "a116dea0-ea5a-49ac-9577-c9450d07e67b",
+		"name": "NestFlorify",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "45773708",
+		"_collection_link": "https://behruz-3796625.postman.co/workspace/Behruz's-Workspace~12555259-3137-4a1e-8f79-4806d989b0cd/collection/45773708-a116dea0-ea5a-49ac-9577-c9450d07e67b?action=share&source=collection_link&creator=45773708"
+	},
+	"item": [
+		{
+			"name": "admin",
+			"item": [
+				{
+					"name": "createAdmin",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"username\":\"Test12\",\r\n    \"phone_number\":\"+998970987659\",\r\n    \"email\":\"Toshkent1@gmail.com\",\r\n    \"password\":\"TestUser1one\",\r\n    \"role\":\"superadmin\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "localhost:3000/api/v1/admin"
+					},
+					"response": []
+				},
+				{
+					"name": "getAllAdmins",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"username\":\"Test12\",\r\n    \"phone_number\":\"+998970987659\",\r\n    \"email\":\"Toshkent1@gmail.com\",\r\n    \"password\":\"TestUser1one\",\r\n    \"role\":\"superadmin\"\r\n}"
+						},
+						"url": "localhost:3000/api/v1/admin"
+					},
+					"response": []
+				},
+				{
+					"name": "getAdminById",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"username\":\"Test12\",\r\n    \"phone_number\":\"+998970987659\",\r\n    \"email\":\"Toshkent1@gmail.com\",\r\n    \"password\":\"TestUser1one\",\r\n    \"role\":\"superadmin\"\r\n}"
+						},
+						"url": "localhost:3000/api/v1/admin/6898429f60899e3c3c2383b5"
+					},
+					"response": []
+				},
+				{
+					"name": "updateAdminById",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"username\":\"Test12\",\r\n    \"phone_number\":\"+998970987659\",\r\n    \"email\":\"Toshkent1@gmail.com\",\r\n    \"password\":\"TestUser1ones\",\r\n    \"role\":\"superadmin\"\r\n}"
+						},
+						"url": "localhost:3000/api/v1/admin/6898429f60899e3c3c2383b5"
+					},
+					"response": []
+				},
+				{
+					"name": "deleteAdminById",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"username\":\"Test12\",\r\n    \"phone_number\":\"+998970987659\",\r\n    \"email\":\"Toshkent1@gmail.com\",\r\n    \"password\":\"TestUser1ones\",\r\n    \"role\":\"superadmin\"\r\n}"
+						},
+						"url": "localhost:3000/api/v1/admin/68984b8660899e3c3c2383e8"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "salesman",
+			"item": [
+				{
+					"name": "createSalesman",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"username\": \"salesman5\",\r\n    \"full_name\": \"Nilufar Mirzaeva\",\r\n    \"phone\": \"+998945678901\",\r\n    \"email\": \"nilufar.m@example.com\",\r\n    \"adress\": \"Namangan, Mustaqillik ko'chasi\",\r\n    \"password\": \"nilufar2025\"\r\n  }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "localhost:3000/api/v1/salesman"
+					},
+					"response": []
+				},
+				{
+					"name": "getAllSalesmans",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"username\": \"salesman5\",\r\n    \"full_name\": \"Nilufar Mirzaeva\",\r\n    \"phone\": \"+998945678901\",\r\n    \"email\": \"nilufar.m@example.com\",\r\n    \"adress\": \"Namangan, Mustaqillik ko'chasi\",\r\n    \"password\": \"nilufar2025\"\r\n  }"
+						},
+						"url": "localhost:3000/api/v1/salesman/"
+					},
+					"response": []
+				},
+				{
+					"name": "getSalesmanById",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"username\": \"salesman5\",\r\n    \"full_name\": \"Nilufar Mirzaeva\",\r\n    \"phone\": \"+998945678901\",\r\n    \"email\": \"nilufar.m@example.com\",\r\n    \"adress\": \"Namangan, Mustaqillik ko'chasi\",\r\n    \"password\": \"nilufar2025\"\r\n  }"
+						},
+						"url": "localhost:3000/api/v1/salesman/68986ab0d1eccdfc4ca990a6"
+					},
+					"response": []
+				},
+				{
+					"name": "updateSalesmanById",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"username\": \"salesman5.\",\r\n    \"full_name\": \"Nilufar Mirzaeva\",\r\n    \"phone\": \"+998945678901\",\r\n    \"email\": \"nilufar.m@example.com\",\r\n    \"adress\": \"Namangan, Mustaqillik ko'chasi\",\r\n    \"password\": \"nilufar2025\"\r\n  }"
+						},
+						"url": "localhost:3000/api/v1/salesman/68986ab0d1eccdfc4ca990a6"
+					},
+					"response": []
+				},
+				{
+					"name": "deleteSalesmanById",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"username\": \"salesman5.\",\r\n    \"full_name\": \"Nilufar Mirzaeva\",\r\n    \"phone\": \"+998945678901\",\r\n    \"email\": \"nilufar.m@example.com\",\r\n    \"adress\": \"Namangan, Mustaqillik ko'chasi\",\r\n    \"password\": \"nilufar2025\"\r\n  }"
+						},
+						"url": "localhost:3000/api/v1/salesman/68986ab0d1eccdfc4ca990a6"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "client",
+			"item": [
+				{
+					"name": "createClient",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\":\"Test10\",\r\n    \"phone_number\":\"+998970987650\",\r\n    \"adress\":\"Toshkent\",\r\n    \"password\":\"TestUser1one\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "localhost:3000/api/v1/client"
+					},
+					"response": []
+				},
+				{
+					"name": "getAllClients",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\":\"Test10\",\r\n    \"phone_number\":\"+998970987650\",\r\n    \"adress\":\"Toshkent\",\r\n    \"password\":\"TestUser1one\"\r\n}"
+						},
+						"url": "localhost:3000/api/v1/client"
+					},
+					"response": []
+				},
+				{
+					"name": "getClientById",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\":\"Test10\",\r\n    \"phone_number\":\"+998970987650\",\r\n    \"adress\":\"Toshkent\",\r\n    \"password\":\"TestUser1one\"\r\n}"
+						},
+						"url": "localhost:3000/api/v1/client/689845f560899e3c3c2383ba"
+					},
+					"response": []
+				},
+				{
+					"name": "updateClientById",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\":\"TestOne\",\r\n    \"phone_number\":\"+998970987650\",\r\n    \"adress\":\"Toshkent\",\r\n    \"password\":\"TestUser1one\"\r\n}"
+						},
+						"url": "localhost:3000/api/v1/client/689845f560899e3c3c2383ba"
+					},
+					"response": []
+				},
+				{
+					"name": "deleteClientById",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\":\"Test10\",\r\n    \"phone_number\":\"+998970987650\",\r\n    \"adress\":\"Toshkent\",\r\n    \"password\":\"TestUser1one\"\r\n}"
+						},
+						"url": "localhost:3000/api/v1/client/6898466460899e3c3c2383de"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "category",
+			"item": [
+				{
+					"name": "createCategory",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"Home Appliances\",\r\n  \"description\": \"Household devices like refrigerators, washing machines, and microwaves.\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "localhost:3000/api/v1/category"
+					},
+					"response": []
+				},
+				{
+					"name": "getAllCategories",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Clothing\",\r\n    \"description\": \"Apparel for men, women, and children including casual and formal wear.\"\r\n  }"
+						},
+						"url": "localhost:3000/api/v1/category"
+					},
+					"response": []
+				},
+				{
+					"name": "getCategoryById",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Clothing\",\r\n    \"description\": \"Apparel for men, women, and children including casual and formal wear.\"\r\n  }"
+						},
+						"url": "localhost:3000/api/v1/category/68986bbad1eccdfc4ca990ba"
+					},
+					"response": []
+				},
+				{
+					"name": "updateCategoryById",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Clothing\",\r\n    \"description\": \"Apparel  a for men, women, and children including casual and formal wear.\"\r\n  }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "localhost:3000/api/v1/category/68986bbad1eccdfc4ca990ba"
+					},
+					"response": []
+				},
+				{
+					"name": "deleteCategoryById",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"Home Appliances\",\r\n  \"description\": \"Household devices like refrigerators, washing machines, and microwaves.\"\r\n}\r\n"
+						},
+						"url": "localhost:3000/api/v1/category/68986bbad1eccdfc4ca990ba"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "sold-product",
+			"item": [
+				{
+					"name": "createSoldproduct",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"product_id\": \"689886db9982399be16b18cf\",\r\n    \"client_id\": \"6898462e60899e3c3c2383c6\",\r\n    \"quantity\": 5\r\n  }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "localhost:3000/api/v1/soldproduct"
+					},
+					"response": []
+				},
+				{
+					"name": "getAllSoldProducts",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "localhost:3000/api/v1/soldproduct"
+					},
+					"response": []
+				},
+				{
+					"name": "getSoldProductById",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"product_id\": \"689886db9982399be16b18cf\",\r\n    \"client_id\": \"6898462e60899e3c3c2383c6\",\r\n    \"quantity\": 5\r\n  }"
+						},
+						"url": "localhost:3000/api/v1/soldproduct/68988d3fb67a7869b7246b36"
+					},
+					"response": []
+				},
+				{
+					"name": "updateSoldProductById",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"product_id\": \"689886db9982399be16b18cf\",\r\n    \"client_id\": \"6898462e60899e3c3c2383c6\",\r\n    \"quantity\": 3\r\n  }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "localhost:3000/api/v1/soldproduct/68988d8bb67a7869b7246b3f"
+					},
+					"response": []
+				},
+				{
+					"name": "deleteSoldProductById",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"product_id\": \"689886db9982399be16b18cf\",\r\n    \"client_id\": \"6898462e60899e3c3c2383c6\",\r\n    \"quantity\": 3\r\n  }"
+						},
+						"url": "localhost:3000/api/v1/soldproduct/68988d8bb67a7869b7246b3f"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "product",
+			"item": [
+				{
+					"name": "createProduct",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "  {\r\n    \"name\": \"Unisex Hoodie\",\r\n    \"description\": \"Comfortable hoodie made of fleece for winter wear.\",\r\n    \"price\": 300000,\r\n    \"quantity\": 60,\r\n    \"color\": \"Grey\",\r\n    \"category_id\": \"68986ba7d1eccdfc4ca990b6\",\r\n    \"salesman_id\": \"68986a95d1eccdfc4ca9909c\"\r\n  }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "localhost:3000/api/v1/product"
+					},
+					"response": []
+				},
+				{
+					"name": "getAllProducts",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "  {\r\n    \"name\": \"Unisex Hoodie\",\r\n    \"description\": \"Comfortable hoodie made of fleece for winter wear.\",\r\n    \"price\": 300000,\r\n    \"quantity\": 60,\r\n    \"color\": \"Grey\",\r\n    \"category_id\": \"68986ba7d1eccdfc4ca990b6\",\r\n    \"salesman_id\": \"68986a95d1eccdfc4ca9909c\"\r\n  }"
+						},
+						"url": "localhost:3000/api/v1/product"
+					},
+					"response": []
+				},
+				{
+					"name": "getProductById",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "  {\r\n    \"name\": \"Unisex Hoodie\",\r\n    \"description\": \"Comfortable hoodie made of fleece for winter wear.\",\r\n    \"price\": 300000,\r\n    \"quantity\": 60,\r\n    \"color\": \"Grey\",\r\n    \"category_id\": \"68986ba7d1eccdfc4ca990b6\",\r\n    \"salesman_id\": \"68986a95d1eccdfc4ca9909c\"\r\n  }"
+						},
+						"url": "localhost:3000/api/v1/product/689887039982399be16b18d5"
+					},
+					"response": []
+				},
+				{
+					"name": "updateProductById",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "  {\r\n    \"name\": \"Unisex Hoodie\",\r\n    \"description\": \"Comfortable hoodie made of fleece for winter wears.\",\r\n    \"price\": 300000,\r\n    \"quantity\": 60,\r\n    \"color\": \"Grey\",\r\n    \"category_id\": \"68986ba7d1eccdfc4ca990b6\",\r\n    \"salesman_id\": \"68986a95d1eccdfc4ca9909c\"\r\n  }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "localhost:3000/api/v1/product/689887039982399be16b18d5"
+					},
+					"response": []
+				},
+				{
+					"name": "deleteProductById",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "  {\r\n    \"name\": \"Unisex Hoodie\",\r\n    \"description\": \"Comfortable hoodie made of fleece for winter wears.\",\r\n    \"price\": 300000,\r\n    \"quantity\": 60,\r\n    \"color\": \"Grey\",\r\n    \"category_id\": \"68986ba7d1eccdfc4ca990b6\",\r\n    \"salesman_id\": \"68986a95d1eccdfc4ca9909c\"\r\n  }"
+						},
+						"url": "localhost:3000/api/v1/product/689887039982399be16b18d5"
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
